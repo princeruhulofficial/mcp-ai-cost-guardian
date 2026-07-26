@@ -1,0 +1,24 @@
+name: mcp-ai-cost-guardian
+version: 0.1.0
+description: "Real-time token cost tracking and budget enforcement for AI agents"
+runtime: python
+entry: src.server:main
+tools:
+  - estimate_tokens
+  - estimate_cost
+  - log_usage
+  - get_spend
+  - set_budget
+  - check_budget
+  - suggest_cheaper_model
+  - list_known_models
+category: productivity
+tags:
+  - cost
+  - budget
+  - tokens
+  - llm
+  - agents
+  - entrepreneurship
+pricing_model: free
+requires_api_key: false
